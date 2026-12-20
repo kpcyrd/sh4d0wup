@@ -47,7 +47,7 @@ openssl = "0.10.60"
 osshkeys = { version = "0.7", features = ["rustcrypto-cipher"], default-features = false }
 pcsc = { version = "2.7.0", optional = true }
 peekread = "0.1.1"
-rcgen = { version = "0.13", features = ["aws_lc_rs"] }
+rcgen = { version = "0.14", features = ["aws_lc_rs"] }
 regex = "1.7.0"
 reqwest = { version = "0.11.12", features = ["json", "stream"] }
 sequoia-openpgp = { version = "1.21.0", default-features = false, features = ["compression", "crypto-openssl"] }

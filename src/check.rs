@@ -9,6 +9,7 @@ use nix::sched::CloneFlags;
 use nix::sys::wait::{WaitPidFlag, WaitStatus};
 use std::ffi::OsStr;
 use std::fmt;
+use std::future;
 use std::net::SocketAddr;
 use std::process::Stdio;
 use std::sync::Arc;
@@ -282,7 +283,7 @@ impl Container {
 
         if keep {
             info!("Keeping container around until ^C...");
-            futures::future::pending().await
+            future::pending().await
         } else {
             Ok(())
         }
